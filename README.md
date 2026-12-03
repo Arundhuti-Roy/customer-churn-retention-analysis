@@ -95,7 +95,7 @@ Customer-Churn-Retention-Analysis/
 ## 📸 Project Screenshots
 
 ### 1. Project Overview
-![Project Overview](Screenshots/01_Project_Overview.png
+![Project Overview](Screenshots/01_Project_Overview.png)
 
 ### 2. Transaction Feature Engineering
 ![Transaction Feature Engineering](Screenshots/03_Transaction_Feature_Engineering.png)
