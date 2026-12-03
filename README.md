@@ -101,7 +101,7 @@ Customer-Churn-Retention-Analysis/
 ![Transaction Feature Engineering](Screenshots/03_Transaction_Feature_Engineering.png)
 
 ### 3. Key Findings and Business Recommendations
-![Key Findings and Recommendations](Screenshots/05_Key_Findings_and_Recommendations.png)
+![Key Findings and Recommendations](Screenshots/05_Insights_and_Recommendations.png)
 
 
 
