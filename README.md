@@ -66,8 +66,10 @@ These findings describe associations in the available data and should not be int
 - Cohort analysis measures observed monthly transaction activity, not confirmed subscription retention.
 - The findings are based on historical data and may not represent current customer behaviour.
 
-## Project Structure
 
+## 📁 Project Structure
+
+```text
 Customer-Churn-Retention-Analysis/
 │
 ├── Data/
@@ -89,6 +91,7 @@ Customer-Churn-Retention-Analysis/
 ├── .gitignore
 │
 └── README.md
+```
 
 
 
