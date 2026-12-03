@@ -68,17 +68,43 @@ These findings describe associations in the available data and should not be int
 
 ## Project Structure
 
-```text
-Customer Churn & Retention Analysis/
+Customer-Churn-Retention-Analysis/
+│
 ├── Data/
 │   └── Raw/
 │       ├── members_v3.csv
 │       ├── train_v2.csv
 │       └── transactions_v2.csv
+│
 ├── Notebook/
-│   └── customer_churn_retention_analysis.ipynb
+│   └── Customer_Churn_Retention_Analysis.ipynb
+│
+├── Screenshots/
+│   ├── 01_Project_Overview.png
+│   ├── 02_Age_Data_Quality_Check.png
+│   ├── 03_Transaction_Feature_Engineering.png
+│   ├── 04_Churn_Rate_by_Age_Group.png
+│   └── 05_Key_Findings_and_Recommendations.png
+│
+├── .gitignore
+│
 └── README.md
-```
+
+
+
+## 📸 Project Screenshots
+
+### 1. Project Overview
+![Project Overview](Screenshots/01_Project_Overview.png
+
+### 2. Transaction Feature Engineering
+![Transaction Feature Engineering](Screenshots/03_Transaction_Feature_Engineering.png)
+
+### 3. Key Findings and Business Recommendations
+![Key Findings and Recommendations](Screenshots/05_Key_Findings_and_Recommendations.png)
+
+
+
 
 ## How to Run
 
